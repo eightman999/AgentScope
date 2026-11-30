@@ -1,3 +1,5 @@
+![Banner](./.github/banner.svg)
+
 # AgentScope
 
 GitHub公開リポジトリを、実行時のAgentic AIかどうかという観点から証拠付きで監査するローカルCLIです。
@@ -60,3 +62,7 @@ python3 scripts/build_release_bundle.py \
 生成後はbundle内のwheelをcleanなPython環境へinstallし、`run.sh audit <GitHub URL>`を実行します。
 
 仕様の正典は[`spec.md`](spec.md)、実行順は[`IMPLEMENTATION_PLAN.md`](IMPLEMENTATION_PLAN.md)です。
+
+---
+
+**Sponsor:** If this project is useful to you, consider [sponsoring @eightman999](https://github.com/sponsors/eightman999).
